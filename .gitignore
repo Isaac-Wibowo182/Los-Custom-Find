@@ -21,3 +21,7 @@
 # OS generated
 .DS_Store
 Thumbs.db
+Assets.zip
+*.tgz
+*.rar
+*.stl
