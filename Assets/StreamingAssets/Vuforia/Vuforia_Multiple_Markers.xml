@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="markerspoiler5point2" size="3.000000 3.000000" />
+    <ImageTarget name="markerspoiler5" size="3.000000 3.000000" />
+    <ImageTarget name="markerspoiler4point2" size="3.000000 3.000000" />
+    <ImageTarget name="markerspoiler4" size="3.000000 3.000000" />
+    <ImageTarget name="markerspoiler3" size="3.000000 3.000000" />
+    <ImageTarget name="markerspoiler2" size="3.000000 1.500000" />
+    <ImageTarget name="markerseat4" size="3.000000 3.000000" />
+    <ImageTarget name="markerseat3point2" size="3.000000 3.000000" />
+    <ImageTarget name="markerseat3" size="6.000000 9.000000" />
+    <ImageTarget name="markerseat2point2" size="3.000000 3.866667" />
+    <ImageTarget name="markerseat2" size="3.000000 4.512712" />
+    <ImageTarget name="markerrim10point2" size="3.000000 2.859677" />
+    <ImageTarget name="markerrim10" size="3.000000 2.859677" />
+    <ImageTarget name="markerrim9point3" size="3.000000 2.859677" />
+    <ImageTarget name="markerrim9point2" size="3.000000 3.000000" />
+    <ImageTarget name="markerrim9" size="3.000000 3.000000" />
+    <ImageTarget name="markerrim8" size="3.000000 3.000000" />
+    <ImageTarget name="markerrim7" size="3.000000 3.000000" />
+    <ImageTarget name="markerrim6" size="3.000000 3.000000" />
+    <ImageTarget name="markerrim5" size="3.000000 3.000000" />
+    <ImageTarget name="markerrim4" size="3.000000 3.000000" />
+    <ImageTarget name="markerrim3" size="3.000000 3.000000" />
+    <ImageTarget name="markerrim2point1" size="3.000000 3.000000" />
+    <ImageTarget name="markerrim2" size="3.000000 3.003846" />
+    <ImageTarget name="markerrim1" size="3.000000 3.000000" />
+    <ImageTarget name="markersw1" size="3.000000 2.952460" />
+    <ImageTarget name="markerspoiler1" size="3.000000 3.000000" />
+    <ImageTarget name="markerseat1" size="3.000000 3.000000" />
+  </Tracking>
+</QCARConfig>
