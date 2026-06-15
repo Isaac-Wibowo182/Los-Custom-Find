@@ -1,21 +1,3 @@
-%YAML 1.1
-%TAG !u! tag:unity3d.com,2011:
---- !u!1045 &1
-EditorBuildSettings:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Scenes:
-  - enabled: 1
-    path: Assets/Scenes/SampleScene.unity
-    guid: 9fc0d4010bbf28b4594072e72b8655ab
-  - enabled: 1
-    path: Assets/Main Menu.unity
-    guid: a7d5e7c2bc2b93c45b51f762bd0f14e3
-  - enabled: 1
-    path: Assets/Augmented Reality.unity
-    guid: be2f9e31f73f3e444b059205431c617d
-  - enabled: 1
-    path: Assets/Showcase.unity
-    guid: 386adfab4b29e0b4997d7abffef06eb9
-  m_configObjects:
-    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 02478d468364c0944ab37365d04a38b5, type: 2}
+version https://git-lfs.github.com/spec/v1
+oid sha256:bc740ee429778909cabe901bd99569f0e0c705bcfc2752ae3b570841d1d21aa2
+size 647
